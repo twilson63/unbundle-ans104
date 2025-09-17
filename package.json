@@ -1,0 +1,37 @@
+{
+  "name": "unbundle-ans104",
+  "version": "1.0.0",
+  "main": "cli.js",
+  "bin": {
+    "arweave-unbundler": "./cli.js"
+  },
+  "scripts": {
+    "start": "node cli.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "validate": "node cli.js validate",
+    "example:validate": "node cli.js validate ABC123_-abc123_-abc123_-abc123_-abc123_-ab",
+    "example:invalid": "node cli.js validate shortid",
+    "help": "node cli.js --help",
+    "version": "node cli.js --version"
+  },
+  "keywords": ["arweave", "unbundle", "ans-104", "cli"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@dha-team/arbundles": "github:dha-team/arbundles",
+    "axios": "^1.12.2",
+    "commander": "^14.0.1"
+  },
+  "description": "CLI tool to download and unbundle Arweave ANS-104 data bundles",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/arweave-unbundler-cli"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/arweave-unbundler-cli/issues"
+  },
+  "homepage": "https://github.com/your-username/arweave-unbundler-cli#readme"
+}
